@@ -1,30 +1,30 @@
 {
-  "generated_at_local": "2026-12-12T05:48:32.811008+00:00",
-  "generated_at_utc": "2026-12-12T05:48:32.811008+00:00",
+  "generated_at_local": "2026-12-13T00:00:51.298571+00:00",
+  "generated_at_utc": "2026-12-13T00:00:51.298571+00:00",
   "items": [
     {
       "name": "Praia de Lavadores",
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.8,
-          "temp_min": 6.4,
+          "temp_max": 16.2,
+          "temp_min": 7.0,
           "wind_speed_10m_max": 7.2,
-          "weather_code": 0
+          "weather_code": 1
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.4,
-          "temp_min": 5.7,
+          "temp_max": 15.3,
+          "temp_min": 6.0,
           "wind_speed_10m_max": 7.6,
-          "weather_code": 1
+          "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.3,
-          "temp_min": 6.3,
-          "wind_speed_10m_max": 8.6,
-          "weather_code": 1
+          "temp_max": 14.9,
+          "temp_min": 6.2,
+          "wind_speed_10m_max": 9.8,
+          "weather_code": 0
         }
       ]
     },
@@ -33,24 +33,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.2,
-          "temp_min": 6.7,
-          "wind_speed_10m_max": 7.6,
+          "temp_max": 15.7,
+          "temp_min": 7.0,
+          "wind_speed_10m_max": 8.2,
           "weather_code": 45
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.1,
-          "temp_min": 6.5,
+          "temp_max": 14.8,
+          "temp_min": 6.7,
           "wind_speed_10m_max": 7.3,
           "weather_code": 1
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.0,
-          "temp_min": 7.0,
-          "wind_speed_10m_max": 10.1,
-          "weather_code": 1
+          "temp_max": 14.7,
+          "temp_min": 6.8,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 0
         }
       ]
     },
@@ -59,24 +59,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 6.9,
-          "wind_speed_10m_max": 7.6,
+          "temp_max": 15.8,
+          "temp_min": 7.2,
+          "wind_speed_10m_max": 8.2,
           "weather_code": 45
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.3,
-          "temp_min": 6.6,
+          "temp_max": 15.0,
+          "temp_min": 6.9,
           "wind_speed_10m_max": 7.3,
           "weather_code": 1
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.2,
-          "temp_min": 7.2,
-          "wind_speed_10m_max": 10.1,
-          "weather_code": 1
+          "temp_max": 14.8,
+          "temp_min": 6.9,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 0
         }
       ]
     },
@@ -85,24 +85,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.3,
-          "temp_min": 6.8,
-          "wind_speed_10m_max": 7.6,
+          "temp_max": 15.7,
+          "temp_min": 7.1,
+          "wind_speed_10m_max": 8.2,
           "weather_code": 45
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.2,
-          "temp_min": 6.5,
+          "temp_max": 14.9,
+          "temp_min": 6.7,
           "wind_speed_10m_max": 7.3,
           "weather_code": 1
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.1,
-          "temp_min": 7.0,
-          "wind_speed_10m_max": 10.1,
-          "weather_code": 1
+          "temp_max": 14.7,
+          "temp_min": 6.8,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 0
         }
       ]
     },
@@ -111,24 +111,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.8,
-          "temp_min": 6.4,
+          "temp_max": 16.2,
+          "temp_min": 7.0,
           "wind_speed_10m_max": 7.2,
-          "weather_code": 0
+          "weather_code": 1
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.4,
-          "temp_min": 5.7,
+          "temp_max": 15.3,
+          "temp_min": 6.0,
           "wind_speed_10m_max": 7.6,
-          "weather_code": 1
+          "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.3,
+          "temp_max": 14.9,
           "temp_min": 6.3,
-          "wind_speed_10m_max": 8.6,
-          "weather_code": 1
+          "wind_speed_10m_max": 9.8,
+          "weather_code": 0
         }
       ]
     },
@@ -137,24 +137,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 6.9,
-          "wind_speed_10m_max": 7.6,
+          "temp_max": 15.8,
+          "temp_min": 7.2,
+          "wind_speed_10m_max": 8.2,
           "weather_code": 45
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.3,
-          "temp_min": 6.6,
+          "temp_max": 14.9,
+          "temp_min": 6.8,
           "wind_speed_10m_max": 7.3,
           "weather_code": 1
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.1,
-          "temp_min": 7.1,
-          "wind_speed_10m_max": 10.1,
-          "weather_code": 1
+          "temp_max": 14.8,
+          "temp_min": 6.9,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 0
         }
       ]
     },
@@ -163,24 +163,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.5,
-          "temp_min": 6.8,
+          "temp_max": 15.7,
+          "temp_min": 7.0,
           "wind_speed_10m_max": 9.4,
           "weather_code": 0
         },
         {
           "date": "2026-12-13",
-          "temp_max": 14.9,
-          "temp_min": 6.0,
-          "wind_speed_10m_max": 9.0,
-          "weather_code": 1
+          "temp_max": 15.0,
+          "temp_min": 6.1,
+          "wind_speed_10m_max": 9.4,
+          "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.9,
-          "temp_min": 6.3,
-          "wind_speed_10m_max": 9.7,
-          "weather_code": 1
+          "temp_max": 14.6,
+          "temp_min": 6.1,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 0
         }
       ]
     },
@@ -189,24 +189,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.7,
-          "temp_min": 6.3,
+          "temp_max": 16.2,
+          "temp_min": 6.9,
           "wind_speed_10m_max": 7.2,
-          "weather_code": 0
+          "weather_code": 1
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.4,
-          "temp_min": 5.7,
+          "temp_max": 15.3,
+          "temp_min": 6.0,
           "wind_speed_10m_max": 7.6,
-          "weather_code": 1
+          "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.3,
+          "temp_max": 14.8,
           "temp_min": 6.2,
-          "wind_speed_10m_max": 8.6,
-          "weather_code": 1
+          "wind_speed_10m_max": 9.8,
+          "weather_code": 0
         }
       ]
     },
@@ -215,24 +215,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 6.9,
-          "wind_speed_10m_max": 7.6,
+          "temp_max": 15.8,
+          "temp_min": 7.2,
+          "wind_speed_10m_max": 8.2,
           "weather_code": 45
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.3,
-          "temp_min": 6.6,
+          "temp_max": 15.0,
+          "temp_min": 6.9,
           "wind_speed_10m_max": 7.3,
           "weather_code": 1
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.2,
-          "temp_min": 7.2,
-          "wind_speed_10m_max": 10.1,
-          "weather_code": 1
+          "temp_max": 14.8,
+          "temp_min": 6.9,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 0
         }
       ]
     },
@@ -241,24 +241,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.7,
-          "temp_min": 6.3,
+          "temp_max": 16.2,
+          "temp_min": 6.9,
           "wind_speed_10m_max": 7.2,
-          "weather_code": 0
+          "weather_code": 1
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.4,
-          "temp_min": 5.7,
+          "temp_max": 15.3,
+          "temp_min": 6.0,
           "wind_speed_10m_max": 7.6,
-          "weather_code": 1
+          "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.3,
+          "temp_max": 14.8,
           "temp_min": 6.2,
-          "wind_speed_10m_max": 8.6,
-          "weather_code": 1
+          "wind_speed_10m_max": 9.8,
+          "weather_code": 0
         }
       ]
     },
@@ -267,24 +267,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.8,
-          "temp_min": 6.4,
+          "temp_max": 16.2,
+          "temp_min": 7.0,
           "wind_speed_10m_max": 7.2,
-          "weather_code": 0
+          "weather_code": 1
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.4,
-          "temp_min": 5.7,
+          "temp_max": 15.3,
+          "temp_min": 6.0,
           "wind_speed_10m_max": 7.6,
-          "weather_code": 1
+          "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.3,
+          "temp_max": 14.9,
           "temp_min": 6.3,
-          "wind_speed_10m_max": 8.6,
-          "weather_code": 1
+          "wind_speed_10m_max": 9.8,
+          "weather_code": 0
         }
       ]
     },
@@ -293,24 +293,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 6.7,
+          "temp_max": 15.7,
+          "temp_min": 6.9,
           "wind_speed_10m_max": 9.4,
           "weather_code": 0
         },
         {
           "date": "2026-12-13",
-          "temp_max": 14.9,
-          "temp_min": 5.9,
-          "wind_speed_10m_max": 9.0,
-          "weather_code": 1
+          "temp_max": 15.0,
+          "temp_min": 6.1,
+          "wind_speed_10m_max": 9.4,
+          "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.9,
-          "temp_min": 6.3,
-          "wind_speed_10m_max": 9.7,
-          "weather_code": 1
+          "temp_max": 14.6,
+          "temp_min": 6.1,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 0
         }
       ]
     },
@@ -319,24 +319,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.8,
-          "temp_min": 6.4,
+          "temp_max": 16.2,
+          "temp_min": 7.0,
           "wind_speed_10m_max": 7.2,
-          "weather_code": 0
+          "weather_code": 1
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.4,
-          "temp_min": 5.7,
+          "temp_max": 15.3,
+          "temp_min": 6.0,
           "wind_speed_10m_max": 7.6,
-          "weather_code": 1
+          "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.3,
+          "temp_max": 14.9,
           "temp_min": 6.3,
-          "wind_speed_10m_max": 8.6,
-          "weather_code": 1
+          "wind_speed_10m_max": 9.8,
+          "weather_code": 0
         }
       ]
     },
@@ -345,24 +345,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.8,
-          "temp_min": 6.4,
+          "temp_max": 16.2,
+          "temp_min": 7.0,
           "wind_speed_10m_max": 7.2,
-          "weather_code": 0
+          "weather_code": 1
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.4,
-          "temp_min": 5.7,
+          "temp_max": 15.3,
+          "temp_min": 6.0,
           "wind_speed_10m_max": 7.6,
-          "weather_code": 1
+          "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.3,
+          "temp_max": 14.9,
           "temp_min": 6.3,
-          "wind_speed_10m_max": 8.6,
-          "weather_code": 1
+          "wind_speed_10m_max": 9.8,
+          "weather_code": 0
         }
       ]
     },
@@ -371,24 +371,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 6.9,
-          "wind_speed_10m_max": 7.6,
+          "temp_max": 15.8,
+          "temp_min": 7.2,
+          "wind_speed_10m_max": 8.2,
           "weather_code": 45
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.3,
-          "temp_min": 6.6,
+          "temp_max": 15.0,
+          "temp_min": 6.9,
           "wind_speed_10m_max": 7.3,
           "weather_code": 1
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.2,
-          "temp_min": 7.2,
-          "wind_speed_10m_max": 10.1,
-          "weather_code": 1
+          "temp_max": 14.8,
+          "temp_min": 6.9,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 0
         }
       ]
     },
@@ -397,24 +397,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 6.7,
+          "temp_max": 15.7,
+          "temp_min": 6.9,
           "wind_speed_10m_max": 9.4,
           "weather_code": 0
         },
         {
           "date": "2026-12-13",
           "temp_max": 14.9,
-          "temp_min": 5.9,
-          "wind_speed_10m_max": 9.0,
-          "weather_code": 1
+          "temp_min": 6.0,
+          "wind_speed_10m_max": 9.4,
+          "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.9,
-          "temp_min": 6.2,
-          "wind_speed_10m_max": 9.7,
-          "weather_code": 1
+          "temp_max": 14.5,
+          "temp_min": 6.1,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 0
         }
       ]
     },
@@ -423,23 +423,23 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.1,
-          "temp_min": 5.3,
-          "wind_speed_10m_max": 7.9,
+          "temp_max": 15.4,
+          "temp_min": 5.7,
+          "wind_speed_10m_max": 7.6,
           "weather_code": 45
         },
         {
           "date": "2026-12-13",
-          "temp_max": 14.8,
-          "temp_min": 4.5,
+          "temp_max": 14.6,
+          "temp_min": 4.8,
           "wind_speed_10m_max": 8.0,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.6,
-          "temp_min": 4.3,
-          "wind_speed_10m_max": 8.3,
+          "temp_max": 14.4,
+          "temp_min": 4.0,
+          "wind_speed_10m_max": 10.1,
           "weather_code": 1
         }
       ]
@@ -449,24 +449,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 6.4,
+          "temp_max": 15.7,
+          "temp_min": 6.7,
           "wind_speed_10m_max": 9.6,
-          "weather_code": 1
+          "weather_code": 0
         },
         {
           "date": "2026-12-13",
-          "temp_max": 15.1,
-          "temp_min": 6.1,
-          "wind_speed_10m_max": 8.6,
+          "temp_max": 15.0,
+          "temp_min": 6.3,
+          "wind_speed_10m_max": 9.0,
           "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.3,
+          "temp_max": 15.2,
           "temp_min": 6.0,
-          "wind_speed_10m_max": 8.9,
-          "weather_code": 2
+          "wind_speed_10m_max": 11.0,
+          "weather_code": 0
         }
       ]
     },
@@ -475,76 +475,54 @@
       "days": [
         {
           "date": "2026-12-12",
-          "temp_max": 15.5,
-          "temp_min": 6.8,
+          "temp_max": 15.7,
+          "temp_min": 7.0,
           "wind_speed_10m_max": 9.4,
           "weather_code": 0
         },
         {
           "date": "2026-12-13",
-          "temp_max": 14.9,
-          "temp_min": 6.0,
-          "wind_speed_10m_max": 9.0,
-          "weather_code": 1
+          "temp_max": 15.0,
+          "temp_min": 6.1,
+          "wind_speed_10m_max": 9.4,
+          "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.9,
-          "temp_min": 6.3,
-          "wind_speed_10m_max": 9.7,
-          "weather_code": 1
+          "temp_max": 14.6,
+          "temp_min": 6.1,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 0
         }
       ]
     },
     {
       "name": "Praia Azul",
-      "days": [
-        {
-          "date": "2026-12-12",
-          "temp_max": 15.3,
-          "temp_min": 6.4,
-          "wind_speed_10m_max": 9.6,
-          "weather_code": 1
-        },
-        {
-          "date": "2026-12-13",
-          "temp_max": 15.1,
-          "temp_min": 6.1,
-          "wind_speed_10m_max": 8.6,
-          "weather_code": 0
-        },
-        {
-          "date": "2026-12-14",
-          "temp_max": 15.2,
-          "temp_min": 5.9,
-          "wind_speed_10m_max": 8.9,
-          "weather_code": 2
-        }
-      ]
+      "days": []
     },
     {
       "name": "Praia da Aguda",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.5,
-          "temp_min": 6.8,
+          "date": "2026-12-13",
+          "temp_max": 15.0,
+          "temp_min": 6.1,
           "wind_speed_10m_max": 9.4,
           "weather_code": 0
         },
         {
-          "date": "2026-12-13",
-          "temp_max": 14.9,
-          "temp_min": 6.0,
-          "wind_speed_10m_max": 9.0,
-          "weather_code": 1
+          "date": "2026-12-14",
+          "temp_max": 14.6,
+          "temp_min": 6.1,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 0
         },
         {
-          "date": "2026-12-14",
-          "temp_max": 14.9,
-          "temp_min": 6.3,
-          "wind_speed_10m_max": 9.7,
-          "weather_code": 1
+          "date": "2026-12-15",
+          "temp_max": 15.0,
+          "temp_min": 6.8,
+          "wind_speed_10m_max": 11.5,
+          "weather_code": 3
         }
       ]
     },
@@ -552,25 +530,25 @@
       "name": "Praia da Rua 37",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.3,
-          "temp_min": 6.4,
-          "wind_speed_10m_max": 9.6,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 15.1,
-          "temp_min": 6.1,
-          "wind_speed_10m_max": 8.6,
+          "temp_max": 14.9,
+          "temp_min": 6.3,
+          "wind_speed_10m_max": 9.0,
           "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.2,
+          "temp_max": 15.1,
           "temp_min": 5.9,
-          "wind_speed_10m_max": 8.9,
-          "weather_code": 2
+          "wind_speed_10m_max": 11.0,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.8,
+          "temp_min": 6.4,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 3
         }
       ]
     },
@@ -578,25 +556,25 @@
       "name": "Praia de Angeiras Sul",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 6.9,
-          "wind_speed_10m_max": 7.6,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 15.3,
-          "temp_min": 6.6,
+          "temp_max": 15.0,
+          "temp_min": 6.9,
           "wind_speed_10m_max": 7.3,
           "weather_code": 1
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.2,
-          "temp_min": 7.2,
-          "wind_speed_10m_max": 10.1,
-          "weather_code": 1
+          "temp_max": 14.8,
+          "temp_min": 6.9,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.5,
+          "temp_min": 8.6,
+          "wind_speed_10m_max": 12.4,
+          "weather_code": 3
         }
       ]
     },
@@ -604,25 +582,25 @@
       "name": "Praia de Árvore",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.2,
-          "temp_min": 5.3,
-          "wind_speed_10m_max": 7.9,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.9,
-          "temp_min": 4.5,
+          "temp_max": 14.6,
+          "temp_min": 4.8,
           "wind_speed_10m_max": 8.0,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.6,
-          "temp_min": 4.3,
-          "wind_speed_10m_max": 8.3,
+          "temp_max": 14.4,
+          "temp_min": 4.0,
+          "wind_speed_10m_max": 10.1,
           "weather_code": 1
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.1,
+          "temp_min": 5.1,
+          "wind_speed_10m_max": 12.0,
+          "weather_code": 3
         }
       ]
     },
@@ -630,25 +608,25 @@
       "name": "Praia da Lagoa",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 5.4,
-          "wind_speed_10m_max": 6.8,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.9,
-          "temp_min": 4.5,
-          "wind_speed_10m_max": 6.9,
+          "temp_max": 14.8,
+          "temp_min": 4.8,
+          "wind_speed_10m_max": 7.0,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.7,
-          "temp_min": 4.3,
-          "wind_speed_10m_max": 8.7,
-          "weather_code": 1
+          "temp_max": 14.6,
+          "temp_min": 4.0,
+          "wind_speed_10m_max": 9.0,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.3,
+          "temp_min": 5.0,
+          "wind_speed_10m_max": 11.8,
+          "weather_code": 3
         }
       ]
     },
@@ -656,25 +634,25 @@
       "name": "Praia de Mindelo",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.2,
-          "temp_min": 5.3,
-          "wind_speed_10m_max": 7.9,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.9,
-          "temp_min": 4.5,
+          "temp_max": 14.6,
+          "temp_min": 4.8,
           "wind_speed_10m_max": 8.0,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.6,
-          "temp_min": 4.3,
-          "wind_speed_10m_max": 8.3,
+          "temp_max": 14.4,
+          "temp_min": 4.0,
+          "wind_speed_10m_max": 10.1,
           "weather_code": 1
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.1,
+          "temp_min": 5.1,
+          "wind_speed_10m_max": 12.0,
+          "weather_code": 3
         }
       ]
     },
@@ -682,25 +660,25 @@
       "name": "Praia Verde",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.3,
-          "temp_min": 5.4,
-          "wind_speed_10m_max": 6.8,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
           "temp_max": 14.8,
-          "temp_min": 4.5,
-          "wind_speed_10m_max": 6.9,
+          "temp_min": 4.8,
+          "wind_speed_10m_max": 7.0,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.7,
-          "temp_min": 4.3,
-          "wind_speed_10m_max": 8.7,
-          "weather_code": 1
+          "temp_max": 14.6,
+          "temp_min": 4.0,
+          "wind_speed_10m_max": 9.0,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.3,
+          "temp_min": 5.0,
+          "wind_speed_10m_max": 11.8,
+          "weather_code": 3
         }
       ]
     },
@@ -708,55 +686,77 @@
       "name": "Praia de Silvalde / Pau da Manobra",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 6.4,
-          "wind_speed_10m_max": 9.6,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 15.1,
-          "temp_min": 6.1,
-          "wind_speed_10m_max": 8.6,
+          "temp_max": 15.0,
+          "temp_min": 6.3,
+          "wind_speed_10m_max": 9.0,
           "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.3,
+          "temp_max": 15.2,
           "temp_min": 6.0,
-          "wind_speed_10m_max": 8.9,
-          "weather_code": 2
+          "wind_speed_10m_max": 11.0,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.9,
+          "temp_min": 6.4,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 3
         }
       ]
     },
     {
       "name": "Praia de Esmoriz",
-      "days": []
-    },
-    {
-      "name": "Praia de Paimó",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.3,
-          "temp_min": 5.4,
-          "wind_speed_10m_max": 6.8,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.8,
-          "temp_min": 4.5,
+          "temp_max": 14.4,
+          "temp_min": 5.1,
           "wind_speed_10m_max": 6.9,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.6,
-          "temp_min": 4.3,
-          "wind_speed_10m_max": 8.7,
-          "weather_code": 1
+          "temp_max": 14.9,
+          "temp_min": 4.6,
+          "wind_speed_10m_max": 7.9,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 14.8,
+          "temp_min": 3.9,
+          "wind_speed_10m_max": 7.5,
+          "weather_code": 3
+        }
+      ]
+    },
+    {
+      "name": "Praia de Paimó",
+      "days": [
+        {
+          "date": "2026-12-13",
+          "temp_max": 14.7,
+          "temp_min": 4.7,
+          "wind_speed_10m_max": 7.0,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-14",
+          "temp_max": 14.5,
+          "temp_min": 4.0,
+          "wind_speed_10m_max": 9.0,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.3,
+          "temp_min": 5.0,
+          "wind_speed_10m_max": 11.8,
+          "weather_code": 3
         }
       ]
     },
@@ -764,25 +764,25 @@
       "name": "Praia de Paramos",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 6.4,
-          "wind_speed_10m_max": 9.6,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 15.1,
-          "temp_min": 6.1,
-          "wind_speed_10m_max": 8.6,
+          "temp_max": 15.0,
+          "temp_min": 6.3,
+          "wind_speed_10m_max": 9.0,
           "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.3,
+          "temp_max": 15.2,
           "temp_min": 6.0,
-          "wind_speed_10m_max": 8.9,
-          "weather_code": 2
+          "wind_speed_10m_max": 11.0,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.9,
+          "temp_min": 6.4,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 3
         }
       ]
     },
@@ -790,25 +790,25 @@
       "name": "Praia de Valadares Sul",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 6.4,
-          "wind_speed_10m_max": 9.6,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 15.1,
-          "temp_min": 6.1,
-          "wind_speed_10m_max": 8.6,
+          "temp_max": 15.0,
+          "temp_min": 6.3,
+          "wind_speed_10m_max": 9.0,
           "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.3,
+          "temp_max": 15.2,
           "temp_min": 6.0,
-          "wind_speed_10m_max": 8.9,
-          "weather_code": 2
+          "wind_speed_10m_max": 11.0,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.9,
+          "temp_min": 6.4,
+          "wind_speed_10m_max": 11.2,
+          "weather_code": 3
         }
       ]
     },
@@ -816,25 +816,25 @@
       "name": "Praia de Vila Chã",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.2,
-          "temp_min": 5.3,
-          "wind_speed_10m_max": 7.9,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.8,
-          "temp_min": 4.5,
+          "temp_max": 14.6,
+          "temp_min": 4.8,
           "wind_speed_10m_max": 8.0,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.6,
-          "temp_min": 4.3,
-          "wind_speed_10m_max": 8.3,
+          "temp_max": 14.4,
+          "temp_min": 4.0,
+          "wind_speed_10m_max": 10.1,
           "weather_code": 1
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.0,
+          "temp_min": 5.1,
+          "wind_speed_10m_max": 12.0,
+          "weather_code": 3
         }
       ]
     },
@@ -842,25 +842,25 @@
       "name": "Praia da Fragosa",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 5.4,
-          "wind_speed_10m_max": 6.8,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.9,
-          "temp_min": 4.5,
-          "wind_speed_10m_max": 6.9,
+          "temp_max": 14.8,
+          "temp_min": 4.8,
+          "wind_speed_10m_max": 7.0,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.7,
-          "temp_min": 4.3,
-          "wind_speed_10m_max": 8.7,
-          "weather_code": 1
+          "temp_max": 14.6,
+          "temp_min": 4.0,
+          "wind_speed_10m_max": 9.0,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.3,
+          "temp_min": 5.0,
+          "wind_speed_10m_max": 11.8,
+          "weather_code": 3
         }
       ]
     },
@@ -868,25 +868,25 @@
       "name": "Praia de Cortegaça",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 14.9,
-          "temp_min": 4.9,
-          "wind_speed_10m_max": 7.0,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.5,
-          "temp_min": 4.7,
-          "wind_speed_10m_max": 6.7,
+          "temp_max": 14.3,
+          "temp_min": 5.0,
+          "wind_speed_10m_max": 6.9,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
           "temp_max": 14.8,
-          "temp_min": 4.4,
-          "wind_speed_10m_max": 6.7,
+          "temp_min": 4.5,
+          "wind_speed_10m_max": 7.9,
           "weather_code": 45
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 14.7,
+          "temp_min": 3.9,
+          "wind_speed_10m_max": 7.5,
+          "weather_code": 3
         }
       ]
     },
@@ -894,25 +894,25 @@
       "name": "Praia de Labruge",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.2,
-          "temp_min": 5.3,
-          "wind_speed_10m_max": 7.9,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.9,
-          "temp_min": 4.5,
+          "temp_max": 14.6,
+          "temp_min": 4.8,
           "wind_speed_10m_max": 8.0,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.6,
-          "temp_min": 4.3,
-          "wind_speed_10m_max": 8.3,
+          "temp_max": 14.4,
+          "temp_min": 4.0,
+          "wind_speed_10m_max": 10.1,
           "weather_code": 1
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.1,
+          "temp_min": 5.1,
+          "wind_speed_10m_max": 12.0,
+          "weather_code": 3
         }
       ]
     },
@@ -920,25 +920,25 @@
       "name": "Praia do Quião",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 5.4,
-          "wind_speed_10m_max": 6.8,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.9,
-          "temp_min": 4.5,
-          "wind_speed_10m_max": 6.9,
+          "temp_max": 14.8,
+          "temp_min": 4.8,
+          "wind_speed_10m_max": 7.0,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.7,
-          "temp_min": 4.3,
-          "wind_speed_10m_max": 8.7,
-          "weather_code": 1
+          "temp_max": 14.6,
+          "temp_min": 4.0,
+          "wind_speed_10m_max": 9.0,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.3,
+          "temp_min": 5.0,
+          "wind_speed_10m_max": 11.8,
+          "weather_code": 3
         }
       ]
     },
@@ -946,25 +946,25 @@
       "name": "Praia de Ofir",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 7.3,
-          "wind_speed_10m_max": 8.7,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.8,
-          "temp_min": 6.5,
+          "temp_max": 14.7,
+          "temp_min": 6.6,
           "wind_speed_10m_max": 8.1,
-          "weather_code": 1
+          "weather_code": 45
         },
         {
           "date": "2026-12-14",
           "temp_max": 14.4,
-          "temp_min": 6.5,
-          "wind_speed_10m_max": 9.3,
+          "temp_min": 6.2,
+          "wind_speed_10m_max": 10.0,
           "weather_code": 1
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.0,
+          "temp_min": 6.6,
+          "wind_speed_10m_max": 11.4,
+          "weather_code": 3
         }
       ]
     },
@@ -972,25 +972,25 @@
       "name": "Praia do Furadouro",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 14.1,
-          "temp_min": 5.1,
-          "wind_speed_10m_max": 6.9,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.0,
-          "temp_min": 5.4,
+          "temp_max": 13.7,
+          "temp_min": 5.8,
           "wind_speed_10m_max": 6.1,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.0,
+          "temp_max": 14.3,
           "temp_min": 5.1,
-          "wind_speed_10m_max": 5.9,
+          "wind_speed_10m_max": 6.9,
           "weather_code": 45
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 14.8,
+          "temp_min": 4.1,
+          "wind_speed_10m_max": 6.9,
+          "weather_code": 3
         }
       ]
     },
@@ -998,25 +998,25 @@
       "name": "Praia de Suave Mar",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 7.3,
-          "wind_speed_10m_max": 8.7,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.8,
-          "temp_min": 6.5,
+          "temp_max": 14.7,
+          "temp_min": 6.6,
           "wind_speed_10m_max": 8.1,
-          "weather_code": 1
+          "weather_code": 45
         },
         {
           "date": "2026-12-14",
           "temp_max": 14.4,
-          "temp_min": 6.5,
-          "wind_speed_10m_max": 9.3,
+          "temp_min": 6.2,
+          "wind_speed_10m_max": 10.0,
           "weather_code": 1
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.0,
+          "temp_min": 6.6,
+          "wind_speed_10m_max": 11.4,
+          "weather_code": 3
         }
       ]
     },
@@ -1024,77 +1024,55 @@
       "name": "Praia do Torrão do Lameiro",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 14.5,
-          "temp_min": 4.0,
-          "wind_speed_10m_max": 7.7,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.3,
-          "temp_min": 4.4,
-          "wind_speed_10m_max": 5.1,
+          "temp_max": 14.0,
+          "temp_min": 4.7,
+          "wind_speed_10m_max": 5.2,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.2,
-          "temp_min": 4.0,
-          "wind_speed_10m_max": 5.6,
+          "temp_max": 14.4,
+          "temp_min": 3.7,
+          "wind_speed_10m_max": 5.8,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.1,
+          "temp_min": 2.8,
+          "wind_speed_10m_max": 6.7,
           "weather_code": 45
         }
       ]
     },
     {
       "name": "Praia da Apúlia",
-      "days": [
-        {
-          "date": "2026-12-12",
-          "temp_max": 15.3,
-          "temp_min": 5.0,
-          "wind_speed_10m_max": 7.4,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-13",
-          "temp_max": 14.7,
-          "temp_min": 4.3,
-          "wind_speed_10m_max": 7.0,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-14",
-          "temp_max": 14.3,
-          "temp_min": 4.2,
-          "wind_speed_10m_max": 8.0,
-          "weather_code": 45
-        }
-      ]
+      "days": []
     },
     {
       "name": "Praia do Cabedelo (Viana)",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.2,
-          "temp_min": 5.4,
-          "wind_speed_10m_max": 7.6,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.9,
-          "temp_min": 4.9,
-          "wind_speed_10m_max": 7.4,
+          "temp_max": 14.7,
+          "temp_min": 5.2,
+          "wind_speed_10m_max": 7.6,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
           "temp_max": 14.7,
-          "temp_min": 4.8,
+          "temp_min": 4.9,
           "wind_speed_10m_max": 8.3,
           "weather_code": 45
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 14.9,
+          "temp_min": 4.3,
+          "wind_speed_10m_max": 10.7,
+          "weather_code": 3
         }
       ]
     },
@@ -1102,25 +1080,25 @@
       "name": "Praia Norte (Viana)",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.5,
-          "temp_min": 7.8,
-          "wind_speed_10m_max": 7.5,
-          "weather_code": 2
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.6,
+          "temp_max": 14.8,
           "temp_min": 7.1,
-          "wind_speed_10m_max": 7.3,
+          "wind_speed_10m_max": 7.2,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
           "temp_max": 14.5,
-          "temp_min": 7.3,
-          "wind_speed_10m_max": 8.6,
+          "temp_min": 7.0,
+          "wind_speed_10m_max": 8.7,
           "weather_code": 45
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.0,
+          "temp_min": 6.8,
+          "wind_speed_10m_max": 14.5,
+          "weather_code": 3
         }
       ]
     },
@@ -1128,25 +1106,25 @@
       "name": "Praia de São Jacinto",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.5,
-          "temp_min": 3.5,
-          "wind_speed_10m_max": 8.4,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 15.2,
-          "temp_min": 4.5,
+          "temp_max": 14.9,
+          "temp_min": 4.9,
           "wind_speed_10m_max": 5.4,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.4,
-          "temp_min": 5.2,
-          "wind_speed_10m_max": 5.9,
-          "weather_code": 45
+          "temp_max": 15.3,
+          "temp_min": 4.7,
+          "wind_speed_10m_max": 6.6,
+          "weather_code": 1
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.9,
+          "temp_min": 5.3,
+          "wind_speed_10m_max": 8.6,
+          "weather_code": 3
         }
       ]
     },
@@ -1154,25 +1132,25 @@
       "name": "Praia da Barra",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.6,
-          "temp_min": 3.5,
-          "wind_speed_10m_max": 8.4,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 15.3,
-          "temp_min": 4.6,
+          "temp_max": 14.9,
+          "temp_min": 4.9,
           "wind_speed_10m_max": 5.4,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.5,
+          "temp_max": 15.4,
+          "temp_min": 4.7,
+          "wind_speed_10m_max": 6.6,
+          "weather_code": 1
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 16.0,
           "temp_min": 5.3,
-          "wind_speed_10m_max": 5.9,
-          "weather_code": 45
+          "wind_speed_10m_max": 8.6,
+          "weather_code": 3
         }
       ]
     },
@@ -1180,25 +1158,25 @@
       "name": "Praia de Carreço",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.5,
-          "temp_min": 7.8,
-          "wind_speed_10m_max": 7.5,
-          "weather_code": 2
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.6,
+          "temp_max": 14.8,
           "temp_min": 7.1,
-          "wind_speed_10m_max": 7.3,
+          "wind_speed_10m_max": 7.2,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
           "temp_max": 14.5,
-          "temp_min": 7.3,
-          "wind_speed_10m_max": 8.6,
+          "temp_min": 7.0,
+          "wind_speed_10m_max": 8.7,
           "weather_code": 45
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.0,
+          "temp_min": 6.8,
+          "wind_speed_10m_max": 14.5,
+          "weather_code": 3
         }
       ]
     },
@@ -1206,25 +1184,25 @@
       "name": "Praia de Afife",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 8.7,
-          "wind_speed_10m_max": 8.5,
-          "weather_code": 2
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.8,
-          "temp_min": 8.3,
-          "wind_speed_10m_max": 8.5,
-          "weather_code": 1
+          "temp_max": 14.9,
+          "temp_min": 8.7,
+          "wind_speed_10m_max": 8.2,
+          "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 14.6,
+          "temp_max": 14.9,
+          "temp_min": 7.4,
+          "wind_speed_10m_max": 10.1,
+          "weather_code": 1
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.6,
           "temp_min": 8.0,
-          "wind_speed_10m_max": 9.4,
-          "weather_code": 2
+          "wind_speed_10m_max": 20.0,
+          "weather_code": 3
         }
       ]
     },
@@ -1232,25 +1210,25 @@
       "name": "Praia da Costa Nova",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.7,
-          "temp_min": 3.9,
-          "wind_speed_10m_max": 7.2,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 15.2,
-          "temp_min": 4.7,
+          "temp_max": 15.0,
+          "temp_min": 5.0,
           "wind_speed_10m_max": 5.5,
           "weather_code": 1
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.1,
-          "temp_min": 4.9,
-          "wind_speed_10m_max": 8.7,
-          "weather_code": 1
+          "temp_max": 14.9,
+          "temp_min": 4.3,
+          "wind_speed_10m_max": 9.3,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.5,
+          "temp_min": 5.1,
+          "wind_speed_10m_max": 10.2,
+          "weather_code": 3
         }
       ]
     },
@@ -1258,25 +1236,25 @@
       "name": "Praia da Vagueira",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.7,
-          "temp_min": 4.0,
-          "wind_speed_10m_max": 7.2,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 15.2,
-          "temp_min": 4.8,
+          "temp_max": 15.0,
+          "temp_min": 5.1,
           "wind_speed_10m_max": 5.5,
           "weather_code": 1
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.1,
-          "temp_min": 4.9,
-          "wind_speed_10m_max": 8.7,
-          "weather_code": 1
+          "temp_max": 14.9,
+          "temp_min": 4.3,
+          "wind_speed_10m_max": 9.3,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.5,
+          "temp_min": 5.1,
+          "wind_speed_10m_max": 10.2,
+          "weather_code": 3
         }
       ]
     },
@@ -1284,25 +1262,25 @@
       "name": "Praia do Areão",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.6,
-          "temp_min": 5.4,
-          "wind_speed_10m_max": 9.5,
-          "weather_code": 0
-        },
-        {
           "date": "2026-12-13",
           "temp_max": 15.2,
-          "temp_min": 5.7,
-          "wind_speed_10m_max": 8.6,
+          "temp_min": 5.8,
+          "wind_speed_10m_max": 8.1,
           "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.2,
-          "temp_min": 5.9,
+          "temp_max": 15.1,
+          "temp_min": 4.9,
+          "wind_speed_10m_max": 11.4,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.6,
+          "temp_min": 5.7,
           "wind_speed_10m_max": 11.8,
-          "weather_code": 1
+          "weather_code": 3
         }
       ]
     },
@@ -1310,25 +1288,25 @@
       "name": "Praia de Mira",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.5,
-          "temp_min": 5.3,
-          "wind_speed_10m_max": 9.5,
-          "weather_code": 0
-        },
-        {
           "date": "2026-12-13",
           "temp_max": 15.1,
-          "temp_min": 5.6,
-          "wind_speed_10m_max": 8.6,
+          "temp_min": 5.7,
+          "wind_speed_10m_max": 8.1,
           "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.2,
-          "temp_min": 5.8,
+          "temp_max": 15.0,
+          "temp_min": 4.8,
+          "wind_speed_10m_max": 11.4,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.6,
+          "temp_min": 5.7,
           "wind_speed_10m_max": 11.8,
-          "weather_code": 1
+          "weather_code": 3
         }
       ]
     },
@@ -1336,25 +1314,25 @@
       "name": "Praia da Tocha",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.3,
-          "temp_min": 6.5,
-          "wind_speed_10m_max": 9.8,
-          "weather_code": 0
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 14.9,
+          "temp_max": 15.1,
           "temp_min": 6.3,
-          "wind_speed_10m_max": 9.7,
+          "wind_speed_10m_max": 9.3,
           "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.2,
-          "temp_min": 6.7,
-          "wind_speed_10m_max": 12.9,
-          "weather_code": 1
+          "temp_max": 14.8,
+          "temp_min": 5.6,
+          "wind_speed_10m_max": 11.9,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 15.5,
+          "temp_min": 6.2,
+          "wind_speed_10m_max": 11.4,
+          "weather_code": 3
         }
       ]
     },
@@ -1362,25 +1340,25 @@
       "name": "Praia de Buarcos",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.5,
-          "temp_min": 5.1,
-          "wind_speed_10m_max": 7.8,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-13",
-          "temp_max": 15.3,
-          "temp_min": 4.9,
-          "wind_speed_10m_max": 6.6,
+          "temp_max": 15.2,
+          "temp_min": 5.2,
+          "wind_speed_10m_max": 6.5,
           "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.4,
-          "temp_min": 6.2,
+          "temp_max": 14.9,
+          "temp_min": 4.9,
           "wind_speed_10m_max": 7.9,
           "weather_code": 1
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 16.3,
+          "temp_min": 4.9,
+          "wind_speed_10m_max": 11.9,
+          "weather_code": 3
         }
       ]
     },
@@ -1388,31 +1366,53 @@
       "name": "Praia de Quiaios",
       "days": [
         {
-          "date": "2026-12-12",
-          "temp_max": 15.4,
-          "temp_min": 6.4,
-          "wind_speed_10m_max": 9.0,
-          "weather_code": 0
-        },
-        {
           "date": "2026-12-13",
           "temp_max": 15.0,
-          "temp_min": 6.5,
-          "wind_speed_10m_max": 9.4,
+          "temp_min": 6.4,
+          "wind_speed_10m_max": 8.8,
           "weather_code": 0
         },
         {
           "date": "2026-12-14",
-          "temp_max": 15.2,
-          "temp_min": 6.7,
-          "wind_speed_10m_max": 11.9,
-          "weather_code": 1
+          "temp_max": 14.9,
+          "temp_min": 5.9,
+          "wind_speed_10m_max": 11.0,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 16.0,
+          "temp_min": 6.0,
+          "wind_speed_10m_max": 10.1,
+          "weather_code": 3
         }
       ]
     },
     {
       "name": "Praia do Cabedelo (Figueira)",
-      "days": []
+      "days": [
+        {
+          "date": "2026-12-13",
+          "temp_max": 15.3,
+          "temp_min": 5.3,
+          "wind_speed_10m_max": 6.5,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-14",
+          "temp_max": 15.1,
+          "temp_min": 5.1,
+          "wind_speed_10m_max": 7.9,
+          "weather_code": 1
+        },
+        {
+          "date": "2026-12-15",
+          "temp_max": 16.5,
+          "temp_min": 5.0,
+          "wind_speed_10m_max": 11.9,
+          "weather_code": 3
+        }
+      ]
     }
   ]
 }
