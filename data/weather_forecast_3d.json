@@ -1,6 +1,6 @@
 {
-  "generated_at_local": "2026-12-24T00:15:08.829241+00:00",
-  "generated_at_utc": "2026-12-24T00:15:08.829241+00:00",
+  "generated_at_local": "2026-12-24T06:04:08.131344+00:00",
+  "generated_at_utc": "2026-12-24T06:04:08.131344+00:00",
   "items": [
     {
       "name": "Praia de Lavadores",
@@ -524,7 +524,29 @@
     },
     {
       "name": "Praia da Aguda",
-      "days": []
+      "days": [
+        {
+          "date": "2026-12-24",
+          "temp_max": 16.2,
+          "temp_min": 6.6,
+          "wind_speed_10m_max": 6.9,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-25",
+          "temp_max": 16.7,
+          "temp_min": 7.2,
+          "wind_speed_10m_max": 9.0,
+          "weather_code": 1
+        },
+        {
+          "date": "2026-12-26",
+          "temp_max": 15.9,
+          "temp_min": 5.7,
+          "wind_speed_10m_max": 9.0,
+          "weather_code": 3
+        }
+      ]
     },
     {
       "name": "Praia da Rua 37",
@@ -580,29 +602,7 @@
     },
     {
       "name": "Praia de Árvore",
-      "days": [
-        {
-          "date": "2026-12-24",
-          "temp_max": 15.5,
-          "temp_min": 6.5,
-          "wind_speed_10m_max": 6.1,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-25",
-          "temp_max": 17.2,
-          "temp_min": 5.2,
-          "wind_speed_10m_max": 6.8,
-          "weather_code": 1
-        },
-        {
-          "date": "2026-12-26",
-          "temp_max": 15.3,
-          "temp_min": 4.7,
-          "wind_speed_10m_max": 7.6,
-          "weather_code": 3
-        }
-      ]
+      "days": []
     },
     {
       "name": "Praia da Lagoa",
@@ -1074,7 +1074,29 @@
     },
     {
       "name": "Praia do Cabedelo (Viana)",
-      "days": []
+      "days": [
+        {
+          "date": "2026-12-24",
+          "temp_max": 15.4,
+          "temp_min": 6.0,
+          "wind_speed_10m_max": 5.8,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-25",
+          "temp_max": 17.3,
+          "temp_min": 4.6,
+          "wind_speed_10m_max": 7.1,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-26",
+          "temp_max": 15.3,
+          "temp_min": 3.9,
+          "wind_speed_10m_max": 7.2,
+          "weather_code": 3
+        }
+      ]
     },
     {
       "name": "Praia Norte (Viana)",
@@ -1156,29 +1178,7 @@
     },
     {
       "name": "Praia de Carreço",
-      "days": [
-        {
-          "date": "2026-12-24",
-          "temp_max": 15.7,
-          "temp_min": 8.6,
-          "wind_speed_10m_max": 6.2,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-25",
-          "temp_max": 16.9,
-          "temp_min": 7.8,
-          "wind_speed_10m_max": 8.0,
-          "weather_code": 0
-        },
-        {
-          "date": "2026-12-26",
-          "temp_max": 15.5,
-          "temp_min": 7.0,
-          "wind_speed_10m_max": 7.9,
-          "weather_code": 3
-        }
-      ]
+      "days": []
     },
     {
       "name": "Praia de Afife",
